@@ -1,0 +1,31 @@
+.content-row {
+  margin-bottom: 3rem;
+  padding: 0 2rem;
+}
+
+.content-row-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #e5e5e5;
+}
+
+.content-row-container {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+  scroll-behavior: smooth;
+}
+
+.content-row-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.content-row-container::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.content-row-container::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 3px;
+}

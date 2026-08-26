@@ -1,0 +1,168 @@
+.details-page {
+  min-height: 100vh;
+  position: relative;
+}
+
+.details-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70vh;
+}
+
+.details-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(20,20,20,0.3) 0%,
+    rgba(20,20,20,0.7) 50%,
+    #141414 100%
+  );
+}
+
+.details-content {
+  position: relative;
+  z-index: 1;
+  padding: 120px 3rem 2rem;
+  max-width: 800px;
+}
+
+.back-button {
+  background: rgba(0,0,0,0.5);
+  color: #ffffff;
+  border: 1px solid #444;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background: rgba(0,0,0,0.7);
+}
+
+.details-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.details-meta {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  color: #ccc;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.details-rating {
+  color: #ffd700;
+}
+
+.genre-tag {
+  background: #333;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.details-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btn-play,
+.btn-list {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-play {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.btn-play:hover {
+  background-color: #e50914;
+  color: #ffffff;
+}
+
+.btn-list {
+  background-color: rgba(109,109,110,0.7);
+  color: #ffffff;
+}
+
+.btn-list:hover {
+  background-color: rgba(109,109,110,0.4);
+}
+
+.btn-list.added {
+  background-color: #e50914;
+}
+
+.details-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #e5e5e5;
+  margin-bottom: 2rem;
+}
+
+.details-cast h3,
+.network-info h3 {
+  margin-bottom: 1rem;
+  color: #e5e5e5;
+}
+
+.cast-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.actor {
+  background: #333;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.network-info {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+}
+
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 1rem;
+}
+
+.not-found button {
+  padding: 0.75rem 2rem;
+  background: #e50914;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

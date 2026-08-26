@@ -1,0 +1,9 @@
+.home-page {
+  min-height: 100vh;
+}
+
+.content-sections {
+  position: relative;
+  z-index: 2;
+  margin-top: -2rem;
+}

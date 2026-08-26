@@ -1,0 +1,27 @@
+.mylist-page {
+  padding-top: 100px;
+  min-height: 100vh;
+}
+
+.mylist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.empty-list {
+  text-align: center;
+  padding: 4rem;
+  color: #999;
+}
+
+.empty-list-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.empty-list h2 {
+  color: #e5e5e5;
+  margin-bottom: 0.5rem;
+}
