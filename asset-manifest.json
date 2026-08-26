@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/streamflix/static/css/main.00270eb1.css",
+    "main.js": "/streamflix/static/js/main.62ea20a0.js",
+    "static/js/453.5789896c.chunk.js": "/streamflix/static/js/453.5789896c.chunk.js",
+    "index.html": "/streamflix/index.html",
+    "main.00270eb1.css.map": "/streamflix/static/css/main.00270eb1.css.map",
+    "main.62ea20a0.js.map": "/streamflix/static/js/main.62ea20a0.js.map",
+    "453.5789896c.chunk.js.map": "/streamflix/static/js/453.5789896c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.00270eb1.css",
+    "static/js/main.62ea20a0.js"
+  ]
+}
